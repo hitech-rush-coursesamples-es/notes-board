@@ -1,0 +1,13 @@
+{
+  "name": "notes-board-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interfaz web del tablero de notas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
